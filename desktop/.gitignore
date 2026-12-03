@@ -1,0 +1,10 @@
+/.build-venv/
+/build/
+/dist/
+/node_modules/
+/src-tauri/target/
+/src-tauri/binaries/backend/
+__pycache__/
+*.py[cod]
+!package-lock.json
+!/src-tauri/Cargo.lock
