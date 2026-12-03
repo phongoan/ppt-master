@@ -1,0 +1,20 @@
+[package]
+name = "ppt-master-desktop"
+version = "0.1.0"
+description = "PPT Master desktop MVP"
+authors = ["PPT Master"]
+edition = "2021"
+rust-version = "1.77.2"
+
+[lib]
+name = "ppt_master_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+base64 = "0.22"
+rfd = "0.15"
+serde_json = "1"
+tauri = { version = "2", features = [] }
